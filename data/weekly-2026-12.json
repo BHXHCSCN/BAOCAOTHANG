@@ -1,0 +1,713 @@
+{
+  "ok": true,
+  "nam": 2026,
+  "thang": 12,
+  "tuan": 0,
+  "ngayChot": null,
+  "kyBaoCao": "Tháng 12/2026",
+  "mocBaoCao": "Chưa có số liệu đã chốt",
+  "weekCount": 5,
+  "weeks": [
+    {
+      "tuan": 1,
+      "tuNgay": "2026-12-01",
+      "denNgay": "2026-12-06"
+    },
+    {
+      "tuan": 2,
+      "tuNgay": "2026-12-07",
+      "denNgay": "2026-12-13"
+    },
+    {
+      "tuan": 3,
+      "tuNgay": "2026-12-14",
+      "denNgay": "2026-12-20"
+    },
+    {
+      "tuan": 4,
+      "tuNgay": "2026-12-21",
+      "denNgay": "2026-12-27"
+    },
+    {
+      "tuan": 5,
+      "tuNgay": "2026-12-28",
+      "denNgay": "2026-12-31"
+    }
+  ],
+  "donVi": [
+    {
+      "donVi": "Cái Nước",
+      "tuan": [
+        {
+          "tuan": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1563,
+          "tnLK": 1721,
+          "bhtnLK": 1434
+        },
+        {
+          "tuan": 2,
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1563,
+          "tnLK": 1721,
+          "bhtnLK": 1434
+        },
+        {
+          "tuan": 3,
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1563,
+          "tnLK": 1721,
+          "bhtnLK": 1434
+        },
+        {
+          "tuan": 4,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1563,
+          "tnLK": 1721,
+          "bhtnLK": 1434
+        },
+        {
+          "tuan": 5,
+          "start": "2026-12-28",
+          "end": "2026-12-31",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1563,
+          "tnLK": 1721,
+          "bhtnLK": 1434
+        }
+      ],
+      "bhxhBB": {
+        "tongThang": 0,
+        "luyKe": 1563,
+        "chiTieu": 1625,
+        "conThieu": 62,
+        "tyLe": 96.18461538461538,
+        "cuoiKyThangTruoc": 1563,
+        "soVoiThangTruoc": 0
+      },
+      "bhxhTN": {
+        "tongThang": 0,
+        "luyKe": 1721,
+        "chiTieu": 1862,
+        "conThieu": 141,
+        "tyLe": 92.42749731471535,
+        "cuoiKyThangTruoc": 1721,
+        "soVoiThangTruoc": 0
+      },
+      "bhtn": {
+        "tongThang": 0,
+        "luyKe": 1434,
+        "chiTieu": 1420,
+        "conThieu": -14,
+        "tyLe": 100.98591549295774,
+        "cuoiKyThangTruoc": 1434,
+        "soVoiThangTruoc": 0
+      },
+      "bhyt": {
+        "chiTieu": 39379,
+        "trangThai": "Đạt 100%"
+      }
+    },
+    {
+      "donVi": "Hưng Mỹ",
+      "tuan": [
+        {
+          "tuan": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 525,
+          "tnLK": 832,
+          "bhtnLK": 407
+        },
+        {
+          "tuan": 2,
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 525,
+          "tnLK": 832,
+          "bhtnLK": 407
+        },
+        {
+          "tuan": 3,
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 525,
+          "tnLK": 832,
+          "bhtnLK": 407
+        },
+        {
+          "tuan": 4,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 525,
+          "tnLK": 832,
+          "bhtnLK": 407
+        },
+        {
+          "tuan": 5,
+          "start": "2026-12-28",
+          "end": "2026-12-31",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 525,
+          "tnLK": 832,
+          "bhtnLK": 407
+        }
+      ],
+      "bhxhBB": {
+        "tongThang": 0,
+        "luyKe": 525,
+        "chiTieu": 815,
+        "conThieu": 290,
+        "tyLe": 64.41717791411043,
+        "cuoiKyThangTruoc": 525,
+        "soVoiThangTruoc": 0
+      },
+      "bhxhTN": {
+        "tongThang": 0,
+        "luyKe": 832,
+        "chiTieu": 1297,
+        "conThieu": 465,
+        "tyLe": 64.14803392444102,
+        "cuoiKyThangTruoc": 832,
+        "soVoiThangTruoc": 0
+      },
+      "bhtn": {
+        "tongThang": 0,
+        "luyKe": 407,
+        "chiTieu": 661,
+        "conThieu": 254,
+        "tyLe": 61.57337367624811,
+        "cuoiKyThangTruoc": 407,
+        "soVoiThangTruoc": 0
+      },
+      "bhyt": {
+        "chiTieu": 29921,
+        "trangThai": "Đạt 100%"
+      }
+    },
+    {
+      "donVi": "Tân Hưng",
+      "tuan": [
+        {
+          "tuan": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 519,
+          "tnLK": 892,
+          "bhtnLK": 426
+        },
+        {
+          "tuan": 2,
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 519,
+          "tnLK": 892,
+          "bhtnLK": 426
+        },
+        {
+          "tuan": 3,
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 519,
+          "tnLK": 892,
+          "bhtnLK": 426
+        },
+        {
+          "tuan": 4,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 519,
+          "tnLK": 892,
+          "bhtnLK": 426
+        },
+        {
+          "tuan": 5,
+          "start": "2026-12-28",
+          "end": "2026-12-31",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 519,
+          "tnLK": 892,
+          "bhtnLK": 426
+        }
+      ],
+      "bhxhBB": {
+        "tongThang": 0,
+        "luyKe": 519,
+        "chiTieu": 652,
+        "conThieu": 133,
+        "tyLe": 79.60122699386503,
+        "cuoiKyThangTruoc": 519,
+        "soVoiThangTruoc": 0
+      },
+      "bhxhTN": {
+        "tongThang": 0,
+        "luyKe": 892,
+        "chiTieu": 1117,
+        "conThieu": 225,
+        "tyLe": 79.85675917636527,
+        "cuoiKyThangTruoc": 892,
+        "soVoiThangTruoc": 0
+      },
+      "bhtn": {
+        "tongThang": 0,
+        "luyKe": 426,
+        "chiTieu": 565,
+        "conThieu": 139,
+        "tyLe": 75.39823008849558,
+        "cuoiKyThangTruoc": 426,
+        "soVoiThangTruoc": 0
+      },
+      "bhyt": {
+        "chiTieu": 25763,
+        "trangThai": "Đạt 100%"
+      }
+    },
+    {
+      "donVi": "Lương Thế Trân",
+      "tuan": [
+        {
+          "tuan": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1182,
+          "tnLK": 1796,
+          "bhtnLK": 1063
+        },
+        {
+          "tuan": 2,
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1182,
+          "tnLK": 1796,
+          "bhtnLK": 1063
+        },
+        {
+          "tuan": 3,
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1182,
+          "tnLK": 1796,
+          "bhtnLK": 1063
+        },
+        {
+          "tuan": 4,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1182,
+          "tnLK": 1796,
+          "bhtnLK": 1063
+        },
+        {
+          "tuan": 5,
+          "start": "2026-12-28",
+          "end": "2026-12-31",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 1182,
+          "tnLK": 1796,
+          "bhtnLK": 1063
+        }
+      ],
+      "bhxhBB": {
+        "tongThang": 0,
+        "luyKe": 1182,
+        "chiTieu": 1151,
+        "conThieu": -31,
+        "tyLe": 102.69331016507385,
+        "cuoiKyThangTruoc": 1182,
+        "soVoiThangTruoc": 0
+      },
+      "bhxhTN": {
+        "tongThang": 0,
+        "luyKe": 1796,
+        "chiTieu": 2043,
+        "conThieu": 247,
+        "tyLe": 87.90993636808615,
+        "cuoiKyThangTruoc": 1796,
+        "soVoiThangTruoc": 0
+      },
+      "bhtn": {
+        "tongThang": 0,
+        "luyKe": 1063,
+        "chiTieu": 978,
+        "conThieu": -85,
+        "tyLe": 108.69120654396728,
+        "cuoiKyThangTruoc": 1063,
+        "soVoiThangTruoc": 0
+      },
+      "bhyt": {
+        "chiTieu": 51742,
+        "trangThai": "Đạt 100%"
+      }
+    },
+    {
+      "donVi": "Cái Đôi Vàm",
+      "tuan": [
+        {
+          "tuan": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 993,
+          "tnLK": 1077,
+          "bhtnLK": 870
+        },
+        {
+          "tuan": 2,
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 993,
+          "tnLK": 1077,
+          "bhtnLK": 870
+        },
+        {
+          "tuan": 3,
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 993,
+          "tnLK": 1077,
+          "bhtnLK": 870
+        },
+        {
+          "tuan": 4,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 993,
+          "tnLK": 1077,
+          "bhtnLK": 870
+        },
+        {
+          "tuan": 5,
+          "start": "2026-12-28",
+          "end": "2026-12-31",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 993,
+          "tnLK": 1077,
+          "bhtnLK": 870
+        }
+      ],
+      "bhxhBB": {
+        "tongThang": 0,
+        "luyKe": 993,
+        "chiTieu": 1206,
+        "conThieu": 213,
+        "tyLe": 82.33830845771143,
+        "cuoiKyThangTruoc": 993,
+        "soVoiThangTruoc": 0
+      },
+      "bhxhTN": {
+        "tongThang": 0,
+        "luyKe": 1077,
+        "chiTieu": 1204,
+        "conThieu": 127,
+        "tyLe": 89.45182724252491,
+        "cuoiKyThangTruoc": 1077,
+        "soVoiThangTruoc": 0
+      },
+      "bhtn": {
+        "tongThang": 0,
+        "luyKe": 870,
+        "chiTieu": 1005,
+        "conThieu": 135,
+        "tyLe": 86.56716417910447,
+        "cuoiKyThangTruoc": 870,
+        "soVoiThangTruoc": 0
+      },
+      "bhyt": {
+        "chiTieu": 27773,
+        "trangThai": "Đạt 100%"
+      }
+    },
+    {
+      "donVi": "Nguyễn Việt Khái",
+      "tuan": [
+        {
+          "tuan": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 541,
+          "tnLK": 1146,
+          "bhtnLK": 427
+        },
+        {
+          "tuan": 2,
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 541,
+          "tnLK": 1146,
+          "bhtnLK": 427
+        },
+        {
+          "tuan": 3,
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 541,
+          "tnLK": 1146,
+          "bhtnLK": 427
+        },
+        {
+          "tuan": 4,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 541,
+          "tnLK": 1146,
+          "bhtnLK": 427
+        },
+        {
+          "tuan": 5,
+          "start": "2026-12-28",
+          "end": "2026-12-31",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 541,
+          "tnLK": 1146,
+          "bhtnLK": 427
+        }
+      ],
+      "bhxhBB": {
+        "tongThang": 0,
+        "luyKe": 541,
+        "chiTieu": 591,
+        "conThieu": 50,
+        "tyLe": 91.53976311336717,
+        "cuoiKyThangTruoc": 541,
+        "soVoiThangTruoc": 0
+      },
+      "bhxhTN": {
+        "tongThang": 0,
+        "luyKe": 1146,
+        "chiTieu": 1257,
+        "conThieu": 111,
+        "tyLe": 91.16945107398568,
+        "cuoiKyThangTruoc": 1146,
+        "soVoiThangTruoc": 0
+      },
+      "bhtn": {
+        "tongThang": 0,
+        "luyKe": 427,
+        "chiTieu": 447,
+        "conThieu": 20,
+        "tyLe": 95.52572706935123,
+        "cuoiKyThangTruoc": 427,
+        "soVoiThangTruoc": 0
+      },
+      "bhyt": {
+        "chiTieu": 28987,
+        "trangThai": "Đạt 100%"
+      }
+    },
+    {
+      "donVi": "Phú Tân",
+      "tuan": [
+        {
+          "tuan": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-06",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 537,
+          "tnLK": 1152,
+          "bhtnLK": 430
+        },
+        {
+          "tuan": 2,
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 537,
+          "tnLK": 1152,
+          "bhtnLK": 430
+        },
+        {
+          "tuan": 3,
+          "start": "2026-12-14",
+          "end": "2026-12-20",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 537,
+          "tnLK": 1152,
+          "bhtnLK": 430
+        },
+        {
+          "tuan": 4,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 537,
+          "tnLK": 1152,
+          "bhtnLK": 430
+        },
+        {
+          "tuan": 5,
+          "start": "2026-12-28",
+          "end": "2026-12-31",
+          "ngayChot": null,
+          "bbPS": 0,
+          "tnPS": 0,
+          "bhtnPS": 0,
+          "bbLK": 537,
+          "tnLK": 1152,
+          "bhtnLK": 430
+        }
+      ],
+      "bhxhBB": {
+        "tongThang": 0,
+        "luyKe": 537,
+        "chiTieu": 541,
+        "conThieu": 4,
+        "tyLe": 99.26062846580407,
+        "cuoiKyThangTruoc": 537,
+        "soVoiThangTruoc": 0
+      },
+      "bhxhTN": {
+        "tongThang": 0,
+        "luyKe": 1152,
+        "chiTieu": 1072,
+        "conThieu": -80,
+        "tyLe": 107.46268656716418,
+        "cuoiKyThangTruoc": 1152,
+        "soVoiThangTruoc": 0
+      },
+      "bhtn": {
+        "tongThang": 0,
+        "luyKe": 430,
+        "chiTieu": 439,
+        "conThieu": 9,
+        "tyLe": 97.9498861047836,
+        "cuoiKyThangTruoc": 430,
+        "soVoiThangTruoc": 0
+      },
+      "bhyt": {
+        "chiTieu": 24726,
+        "trangThai": "Đạt 100%"
+      }
+    }
+  ],
+  "source": "DU_LIEU_TUAN + LICH_SU_TUAN + SO_DAU_KY + CHI_TIEU",
+  "capNhatNgay": "2026-12-04"
+}
