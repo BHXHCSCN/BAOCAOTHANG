@@ -2,10 +2,10 @@
   "ok": true,
   "nam": 2026,
   "thang": 12,
-  "tuan": 0,
-  "ngayChot": null,
+  "tuan": 4,
+  "ngayChot": "2026-12-27",
   "kyBaoCao": "Tháng 12/2026",
-  "mocBaoCao": "Chưa có số liệu đã chốt",
+  "mocBaoCao": "Số liệu đến ngày 27/12/2026",
   "weekCount": 5,
   "weeks": [
     {
@@ -42,49 +42,49 @@
           "tuan": 1,
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1563,
-          "tnLK": 1721,
-          "bhtnLK": 1434
+          "bbLK": 1559,
+          "tnLK": 1730,
+          "bhtnLK": 1428
         },
         {
           "tuan": 2,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1563,
-          "tnLK": 1721,
-          "bhtnLK": 1434
+          "bbLK": 1559,
+          "tnLK": 1730,
+          "bhtnLK": 1428
         },
         {
           "tuan": 3,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1563,
-          "tnLK": 1721,
-          "bhtnLK": 1434
+          "bbLK": 1559,
+          "tnLK": 1730,
+          "bhtnLK": 1428
         },
         {
           "tuan": 4,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "ngayChot": null,
-          "bbPS": 0,
-          "tnPS": 0,
-          "bhtnPS": 0,
-          "bbLK": 1563,
-          "tnLK": 1721,
-          "bhtnLK": 1434
+          "ngayChot": "2026-12-27",
+          "bbPS": 2534,
+          "tnPS": 136,
+          "bhtnPS": 2446,
+          "bbLK": 4093,
+          "tnLK": 1866,
+          "bhtnLK": 3874
         },
         {
           "tuan": 5,
@@ -94,37 +94,37 @@
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1563,
-          "tnLK": 1721,
-          "bhtnLK": 1434
+          "bbLK": 4093,
+          "tnLK": 1866,
+          "bhtnLK": 3874
         }
       ],
       "bhxhBB": {
-        "tongThang": 0,
-        "luyKe": 1563,
+        "tongThang": 2534,
+        "luyKe": 4093,
         "chiTieu": 1625,
-        "conThieu": 62,
-        "tyLe": 96.18461538461538,
-        "cuoiKyThangTruoc": 1563,
-        "soVoiThangTruoc": 0
+        "conThieu": -2468,
+        "tyLe": 251.87692307692308,
+        "cuoiKyThangTruoc": 1559,
+        "soVoiThangTruoc": 2534
       },
       "bhxhTN": {
-        "tongThang": 0,
-        "luyKe": 1721,
+        "tongThang": 136,
+        "luyKe": 1866,
         "chiTieu": 1862,
-        "conThieu": 141,
-        "tyLe": 92.42749731471535,
-        "cuoiKyThangTruoc": 1721,
-        "soVoiThangTruoc": 0
+        "conThieu": -4,
+        "tyLe": 100.21482277121375,
+        "cuoiKyThangTruoc": 1730,
+        "soVoiThangTruoc": 136
       },
       "bhtn": {
-        "tongThang": 0,
-        "luyKe": 1434,
+        "tongThang": 2446,
+        "luyKe": 3874,
         "chiTieu": 1420,
-        "conThieu": -14,
-        "tyLe": 100.98591549295774,
-        "cuoiKyThangTruoc": 1434,
-        "soVoiThangTruoc": 0
+        "conThieu": -2454,
+        "tyLe": 272.8169014084507,
+        "cuoiKyThangTruoc": 1428,
+        "soVoiThangTruoc": 2446
       },
       "bhyt": {
         "chiTieu": 39379,
@@ -138,49 +138,49 @@
           "tuan": 1,
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 525,
-          "tnLK": 832,
-          "bhtnLK": 407
+          "bbLK": 540,
+          "tnLK": 1213,
+          "bhtnLK": 422
         },
         {
           "tuan": 2,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 525,
-          "tnLK": 832,
-          "bhtnLK": 407
+          "bbLK": 540,
+          "tnLK": 1213,
+          "bhtnLK": 422
         },
         {
           "tuan": 3,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 525,
-          "tnLK": 832,
-          "bhtnLK": 407
+          "bbLK": 540,
+          "tnLK": 1213,
+          "bhtnLK": 422
         },
         {
           "tuan": 4,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "ngayChot": null,
-          "bbPS": 0,
-          "tnPS": 0,
-          "bhtnPS": 0,
-          "bbLK": 525,
-          "tnLK": 832,
-          "bhtnLK": 407
+          "ngayChot": "2026-12-27",
+          "bbPS": 208,
+          "tnPS": -289,
+          "bhtnPS": 242,
+          "bbLK": 748,
+          "tnLK": 924,
+          "bhtnLK": 664
         },
         {
           "tuan": 5,
@@ -190,37 +190,37 @@
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 525,
-          "tnLK": 832,
-          "bhtnLK": 407
+          "bbLK": 748,
+          "tnLK": 924,
+          "bhtnLK": 664
         }
       ],
       "bhxhBB": {
-        "tongThang": 0,
-        "luyKe": 525,
+        "tongThang": 208,
+        "luyKe": 748,
         "chiTieu": 815,
-        "conThieu": 290,
-        "tyLe": 64.41717791411043,
-        "cuoiKyThangTruoc": 525,
-        "soVoiThangTruoc": 0
+        "conThieu": 67,
+        "tyLe": 91.77914110429448,
+        "cuoiKyThangTruoc": 540,
+        "soVoiThangTruoc": 208
       },
       "bhxhTN": {
-        "tongThang": 0,
-        "luyKe": 832,
+        "tongThang": -289,
+        "luyKe": 924,
         "chiTieu": 1297,
-        "conThieu": 465,
-        "tyLe": 64.14803392444102,
-        "cuoiKyThangTruoc": 832,
-        "soVoiThangTruoc": 0
+        "conThieu": 373,
+        "tyLe": 71.24132613723978,
+        "cuoiKyThangTruoc": 1213,
+        "soVoiThangTruoc": -289
       },
       "bhtn": {
-        "tongThang": 0,
-        "luyKe": 407,
+        "tongThang": 242,
+        "luyKe": 664,
         "chiTieu": 661,
-        "conThieu": 254,
-        "tyLe": 61.57337367624811,
-        "cuoiKyThangTruoc": 407,
-        "soVoiThangTruoc": 0
+        "conThieu": -3,
+        "tyLe": 100.45385779122542,
+        "cuoiKyThangTruoc": 422,
+        "soVoiThangTruoc": 242
       },
       "bhyt": {
         "chiTieu": 29921,
@@ -234,49 +234,49 @@
           "tuan": 1,
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 519,
-          "tnLK": 892,
-          "bhtnLK": 426
+          "bbLK": 529,
+          "tnLK": 1082,
+          "bhtnLK": 430
         },
         {
           "tuan": 2,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 519,
-          "tnLK": 892,
-          "bhtnLK": 426
+          "bbLK": 529,
+          "tnLK": 1082,
+          "bhtnLK": 430
         },
         {
           "tuan": 3,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 519,
-          "tnLK": 892,
-          "bhtnLK": 426
+          "bbLK": 529,
+          "tnLK": 1082,
+          "bhtnLK": 430
         },
         {
           "tuan": 4,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "ngayChot": null,
-          "bbPS": 0,
-          "tnPS": 0,
-          "bhtnPS": 0,
-          "bbLK": 519,
-          "tnLK": 892,
-          "bhtnLK": 426
+          "ngayChot": "2026-12-27",
+          "bbPS": 202,
+          "tnPS": -119,
+          "bhtnPS": 217,
+          "bbLK": 731,
+          "tnLK": 963,
+          "bhtnLK": 647
         },
         {
           "tuan": 5,
@@ -286,37 +286,37 @@
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 519,
-          "tnLK": 892,
-          "bhtnLK": 426
+          "bbLK": 731,
+          "tnLK": 963,
+          "bhtnLK": 647
         }
       ],
       "bhxhBB": {
-        "tongThang": 0,
-        "luyKe": 519,
+        "tongThang": 202,
+        "luyKe": 731,
         "chiTieu": 652,
-        "conThieu": 133,
-        "tyLe": 79.60122699386503,
-        "cuoiKyThangTruoc": 519,
-        "soVoiThangTruoc": 0
+        "conThieu": -79,
+        "tyLe": 112.11656441717793,
+        "cuoiKyThangTruoc": 529,
+        "soVoiThangTruoc": 202
       },
       "bhxhTN": {
-        "tongThang": 0,
-        "luyKe": 892,
+        "tongThang": -119,
+        "luyKe": 963,
         "chiTieu": 1117,
-        "conThieu": 225,
-        "tyLe": 79.85675917636527,
-        "cuoiKyThangTruoc": 892,
-        "soVoiThangTruoc": 0
+        "conThieu": 154,
+        "tyLe": 86.21307072515667,
+        "cuoiKyThangTruoc": 1082,
+        "soVoiThangTruoc": -119
       },
       "bhtn": {
-        "tongThang": 0,
-        "luyKe": 426,
+        "tongThang": 217,
+        "luyKe": 647,
         "chiTieu": 565,
-        "conThieu": 139,
-        "tyLe": 75.39823008849558,
-        "cuoiKyThangTruoc": 426,
-        "soVoiThangTruoc": 0
+        "conThieu": -82,
+        "tyLe": 114.51327433628317,
+        "cuoiKyThangTruoc": 430,
+        "soVoiThangTruoc": 217
       },
       "bhyt": {
         "chiTieu": 25763,
@@ -330,49 +330,49 @@
           "tuan": 1,
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1182,
-          "tnLK": 1796,
-          "bhtnLK": 1063
+          "bbLK": 1227,
+          "tnLK": 1776,
+          "bhtnLK": 1108
         },
         {
           "tuan": 2,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1182,
-          "tnLK": 1796,
-          "bhtnLK": 1063
+          "bbLK": 1227,
+          "tnLK": 1776,
+          "bhtnLK": 1108
         },
         {
           "tuan": 3,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1182,
-          "tnLK": 1796,
-          "bhtnLK": 1063
+          "bbLK": 1227,
+          "tnLK": 1776,
+          "bhtnLK": 1108
         },
         {
           "tuan": 4,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "ngayChot": null,
-          "bbPS": 0,
-          "tnPS": 0,
-          "bhtnPS": 0,
-          "bbLK": 1182,
-          "tnLK": 1796,
-          "bhtnLK": 1063
+          "ngayChot": "2026-12-27",
+          "bbPS": 292,
+          "tnPS": -150,
+          "bhtnPS": 297,
+          "bbLK": 1519,
+          "tnLK": 1626,
+          "bhtnLK": 1405
         },
         {
           "tuan": 5,
@@ -382,37 +382,37 @@
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 1182,
-          "tnLK": 1796,
-          "bhtnLK": 1063
+          "bbLK": 1519,
+          "tnLK": 1626,
+          "bhtnLK": 1405
         }
       ],
       "bhxhBB": {
-        "tongThang": 0,
-        "luyKe": 1182,
+        "tongThang": 292,
+        "luyKe": 1519,
         "chiTieu": 1151,
-        "conThieu": -31,
-        "tyLe": 102.69331016507385,
-        "cuoiKyThangTruoc": 1182,
-        "soVoiThangTruoc": 0
+        "conThieu": -368,
+        "tyLe": 131.9721980886186,
+        "cuoiKyThangTruoc": 1227,
+        "soVoiThangTruoc": 292
       },
       "bhxhTN": {
-        "tongThang": 0,
-        "luyKe": 1796,
+        "tongThang": -150,
+        "luyKe": 1626,
         "chiTieu": 2043,
-        "conThieu": 247,
-        "tyLe": 87.90993636808615,
-        "cuoiKyThangTruoc": 1796,
-        "soVoiThangTruoc": 0
+        "conThieu": 417,
+        "tyLe": 79.58883994126285,
+        "cuoiKyThangTruoc": 1776,
+        "soVoiThangTruoc": -150
       },
       "bhtn": {
-        "tongThang": 0,
-        "luyKe": 1063,
+        "tongThang": 297,
+        "luyKe": 1405,
         "chiTieu": 978,
-        "conThieu": -85,
-        "tyLe": 108.69120654396728,
-        "cuoiKyThangTruoc": 1063,
-        "soVoiThangTruoc": 0
+        "conThieu": -427,
+        "tyLe": 143.66053169734153,
+        "cuoiKyThangTruoc": 1108,
+        "soVoiThangTruoc": 297
       },
       "bhyt": {
         "chiTieu": 51742,
@@ -426,49 +426,49 @@
           "tuan": 1,
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 993,
-          "tnLK": 1077,
-          "bhtnLK": 870
+          "bbLK": 996,
+          "tnLK": 1103,
+          "bhtnLK": 873
         },
         {
           "tuan": 2,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 993,
-          "tnLK": 1077,
-          "bhtnLK": 870
+          "bbLK": 996,
+          "tnLK": 1103,
+          "bhtnLK": 873
         },
         {
           "tuan": 3,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 993,
-          "tnLK": 1077,
-          "bhtnLK": 870
+          "bbLK": 996,
+          "tnLK": 1103,
+          "bhtnLK": 873
         },
         {
           "tuan": 4,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "ngayChot": null,
-          "bbPS": 0,
-          "tnPS": 0,
-          "bhtnPS": 0,
-          "bbLK": 993,
-          "tnLK": 1077,
-          "bhtnLK": 870
+          "ngayChot": "2026-12-27",
+          "bbPS": 445,
+          "tnPS": -13,
+          "bhtnPS": 462,
+          "bbLK": 1441,
+          "tnLK": 1090,
+          "bhtnLK": 1335
         },
         {
           "tuan": 5,
@@ -478,37 +478,37 @@
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 993,
-          "tnLK": 1077,
-          "bhtnLK": 870
+          "bbLK": 1441,
+          "tnLK": 1090,
+          "bhtnLK": 1335
         }
       ],
       "bhxhBB": {
-        "tongThang": 0,
-        "luyKe": 993,
+        "tongThang": 445,
+        "luyKe": 1441,
         "chiTieu": 1206,
-        "conThieu": 213,
-        "tyLe": 82.33830845771143,
-        "cuoiKyThangTruoc": 993,
-        "soVoiThangTruoc": 0
+        "conThieu": -235,
+        "tyLe": 119.48590381426203,
+        "cuoiKyThangTruoc": 996,
+        "soVoiThangTruoc": 445
       },
       "bhxhTN": {
-        "tongThang": 0,
-        "luyKe": 1077,
+        "tongThang": -13,
+        "luyKe": 1090,
         "chiTieu": 1204,
-        "conThieu": 127,
-        "tyLe": 89.45182724252491,
-        "cuoiKyThangTruoc": 1077,
-        "soVoiThangTruoc": 0
+        "conThieu": 114,
+        "tyLe": 90.53156146179401,
+        "cuoiKyThangTruoc": 1103,
+        "soVoiThangTruoc": -13
       },
       "bhtn": {
-        "tongThang": 0,
-        "luyKe": 870,
+        "tongThang": 462,
+        "luyKe": 1335,
         "chiTieu": 1005,
-        "conThieu": 135,
-        "tyLe": 86.56716417910447,
-        "cuoiKyThangTruoc": 870,
-        "soVoiThangTruoc": 0
+        "conThieu": -330,
+        "tyLe": 132.8358208955224,
+        "cuoiKyThangTruoc": 873,
+        "soVoiThangTruoc": 462
       },
       "bhyt": {
         "chiTieu": 27773,
@@ -522,49 +522,49 @@
           "tuan": 1,
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 541,
-          "tnLK": 1146,
-          "bhtnLK": 427
+          "bbLK": 547,
+          "tnLK": 1187,
+          "bhtnLK": 432
         },
         {
           "tuan": 2,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 541,
-          "tnLK": 1146,
-          "bhtnLK": 427
+          "bbLK": 547,
+          "tnLK": 1187,
+          "bhtnLK": 432
         },
         {
           "tuan": 3,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 541,
-          "tnLK": 1146,
-          "bhtnLK": 427
+          "bbLK": 547,
+          "tnLK": 1187,
+          "bhtnLK": 432
         },
         {
           "tuan": 4,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "ngayChot": null,
-          "bbPS": 0,
-          "tnPS": 0,
-          "bhtnPS": 0,
-          "bbLK": 541,
-          "tnLK": 1146,
-          "bhtnLK": 427
+          "ngayChot": "2026-12-27",
+          "bbPS": 489,
+          "tnPS": -44,
+          "bhtnPS": 485,
+          "bbLK": 1036,
+          "tnLK": 1143,
+          "bhtnLK": 917
         },
         {
           "tuan": 5,
@@ -574,37 +574,37 @@
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 541,
-          "tnLK": 1146,
-          "bhtnLK": 427
+          "bbLK": 1036,
+          "tnLK": 1143,
+          "bhtnLK": 917
         }
       ],
       "bhxhBB": {
-        "tongThang": 0,
-        "luyKe": 541,
+        "tongThang": 489,
+        "luyKe": 1036,
         "chiTieu": 591,
-        "conThieu": 50,
-        "tyLe": 91.53976311336717,
-        "cuoiKyThangTruoc": 541,
-        "soVoiThangTruoc": 0
+        "conThieu": -445,
+        "tyLe": 175.29610829103214,
+        "cuoiKyThangTruoc": 547,
+        "soVoiThangTruoc": 489
       },
       "bhxhTN": {
-        "tongThang": 0,
-        "luyKe": 1146,
+        "tongThang": -44,
+        "luyKe": 1143,
         "chiTieu": 1257,
-        "conThieu": 111,
-        "tyLe": 91.16945107398568,
-        "cuoiKyThangTruoc": 1146,
-        "soVoiThangTruoc": 0
+        "conThieu": 114,
+        "tyLe": 90.9307875894988,
+        "cuoiKyThangTruoc": 1187,
+        "soVoiThangTruoc": -44
       },
       "bhtn": {
-        "tongThang": 0,
-        "luyKe": 427,
+        "tongThang": 485,
+        "luyKe": 917,
         "chiTieu": 447,
-        "conThieu": 20,
-        "tyLe": 95.52572706935123,
-        "cuoiKyThangTruoc": 427,
-        "soVoiThangTruoc": 0
+        "conThieu": -470,
+        "tyLe": 205.14541387024607,
+        "cuoiKyThangTruoc": 432,
+        "soVoiThangTruoc": 485
       },
       "bhyt": {
         "chiTieu": 28987,
@@ -618,49 +618,49 @@
           "tuan": 1,
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 537,
-          "tnLK": 1152,
-          "bhtnLK": 430
+          "bbLK": 542,
+          "tnLK": 1334,
+          "bhtnLK": 435
         },
         {
           "tuan": 2,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 537,
-          "tnLK": 1152,
-          "bhtnLK": 430
+          "bbLK": 542,
+          "tnLK": 1334,
+          "bhtnLK": 435
         },
         {
           "tuan": 3,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "ngayChot": null,
+          "ngayChot": "2026-12-27",
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 537,
-          "tnLK": 1152,
-          "bhtnLK": 430
+          "bbLK": 542,
+          "tnLK": 1334,
+          "bhtnLK": 435
         },
         {
           "tuan": 4,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "ngayChot": null,
-          "bbPS": 0,
-          "tnPS": 0,
-          "bhtnPS": 0,
-          "bbLK": 537,
-          "tnLK": 1152,
-          "bhtnLK": 430
+          "ngayChot": "2026-12-27",
+          "bbPS": 319,
+          "tnPS": -33,
+          "bhtnPS": 336,
+          "bbLK": 861,
+          "tnLK": 1301,
+          "bhtnLK": 771
         },
         {
           "tuan": 5,
@@ -670,37 +670,37 @@
           "bbPS": 0,
           "tnPS": 0,
           "bhtnPS": 0,
-          "bbLK": 537,
-          "tnLK": 1152,
-          "bhtnLK": 430
+          "bbLK": 861,
+          "tnLK": 1301,
+          "bhtnLK": 771
         }
       ],
       "bhxhBB": {
-        "tongThang": 0,
-        "luyKe": 537,
+        "tongThang": 319,
+        "luyKe": 861,
         "chiTieu": 541,
-        "conThieu": 4,
-        "tyLe": 99.26062846580407,
-        "cuoiKyThangTruoc": 537,
-        "soVoiThangTruoc": 0
+        "conThieu": -320,
+        "tyLe": 159.14972273567466,
+        "cuoiKyThangTruoc": 542,
+        "soVoiThangTruoc": 319
       },
       "bhxhTN": {
-        "tongThang": 0,
-        "luyKe": 1152,
+        "tongThang": -33,
+        "luyKe": 1301,
         "chiTieu": 1072,
-        "conThieu": -80,
-        "tyLe": 107.46268656716418,
-        "cuoiKyThangTruoc": 1152,
-        "soVoiThangTruoc": 0
+        "conThieu": -229,
+        "tyLe": 121.36194029850746,
+        "cuoiKyThangTruoc": 1334,
+        "soVoiThangTruoc": -33
       },
       "bhtn": {
-        "tongThang": 0,
-        "luyKe": 430,
+        "tongThang": 336,
+        "luyKe": 771,
         "chiTieu": 439,
-        "conThieu": 9,
-        "tyLe": 97.9498861047836,
-        "cuoiKyThangTruoc": 430,
-        "soVoiThangTruoc": 0
+        "conThieu": -332,
+        "tyLe": 175.626423690205,
+        "cuoiKyThangTruoc": 435,
+        "soVoiThangTruoc": 336
       },
       "bhyt": {
         "chiTieu": 24726,
@@ -709,5 +709,5 @@
     }
   ],
   "source": "DU_LIEU_TUAN + LICH_SU_TUAN + SO_DAU_KY + CHI_TIEU",
-  "capNhatNgay": "2026-12-04"
+  "capNhatNgay": "2026-12-22"
 }
